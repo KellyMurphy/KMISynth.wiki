@@ -28,8 +28,9 @@ Outputs in `build\plugin\KMISynth_artefacts\Release\`:
 | `engine/` | Framework-agnostic C++20 DSP engine (`kmi::Engine`). No JUCE dependency. |
 | `engine/include/kmi/Patch.h` | The complete sound description: every parameter the engine reads. |
 | `engine/src/Presets.cpp` | The factory presets, defined in code. |
-| `engine/src/Algorithm.cpp` | The 64 preset algorithms (edge lists such as `"2>1 4>3"`). |
-| `engine/src/Wavetables.cpp` | The 50 built-in wavetables. |
+| `scripts/presets3/` | Spec files and generator for the third preset set (the last 136 presets). |
+| `engine/src/Algorithm.cpp` | The 148 preset algorithms (edge lists such as `"2>1 4>3"`). |
+| `engine/src/Wavetables.cpp` | The 50 single waves and the 17 wavetable families (built with an FFT at startup). |
 | `plugin/` | JUCE wrapper: parameters, MIDI and state. `plugin/src/Parameters.cpp` is the single parameter description. |
 | `plugin/src/ui/` | The custom UI (pages, controls, preset browser, sequencer view). |
 | `tests/` | Offline engine tests (`kmi_engine_tests`, run by ctest), a CPU benchmark (`kmi_bench`) and the demo renderer (`kmi_render`). |
@@ -61,12 +62,26 @@ Run `kmi_bench` for a per-configuration and per-component CPU breakdown. A full 
 
 Writes `build\installer\KMISynth-<version>-Windows-Setup.exe`. It installs the VST3 into `Common Files\VST3` and optionally the standalone app (with a Start-menu entry), and never touches `Documents\KMISynth`.
 
+## Factory presets
+
+The first 120 presets are written by hand in `engine/src/Presets.cpp`. The third set (the last 136, from **Tine Ladder** on) is generated from the spec files in `scripts/presets3`:
+
+```powershell
+python scripts\presets3\gen.py     # regenerate the presets from the specs
+python scripts\presets3\level.py   # re-measure loudness with kmi_render and update each preset's level
+```
+
+After adding presets, add their rows to the README preset table, render the demos and rebuild the sound player (below).
+
 ## Demo renders
 
 ```powershell
 .\build\tests\Release\kmi_render.exe "$env:USERPROFILE\Music\KMISynth demos"   # 24-bit WAVs + levels
 .\scripts\make-audio-demos.ps1                                                 # regenerate docs/audio MP3s (needs ffmpeg)
+python scripts\make-sound-page.py                                              # rebuild the docs/sounds.html player
 ```
+
+The [sound player](https://kellymurphy.github.io/KMISynth/sounds.html) is served by GitHub Pages from `docs/`. It reads its preset list from the README table, so a preset only appears once it has a row there.
 
 ## UI snapshots
 
@@ -84,7 +99,7 @@ Snapshot mode changes parameters during its second pass, so use a throwaway inst
 
 ## Format compatibility
 
-Enum orders and mod source/destination indices are part of the preset format: **append only**. New built-in wavetables take indices after the reserved User slots (50–57), so existing presets keep working.
+Enum orders and mod source/destination indices are part of the preset format: **append only**. The original 50 waves fill indices 0–49, the User slots are 50–57, and the wavetable families come after them (append only), so existing presets keep working.
 
 ## Implementation notes
 

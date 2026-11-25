@@ -1,6 +1,6 @@
 # KMISynth Wiki
 
-**KMISynth** is a hybrid algorithmic polyphonic synthesizer for Windows (VST3 plugin and standalone app). Each of its 16 voices has **8 multi-mode oscillators** wired together by **morphable algorithms**. They feed a **digital multimode filter**, then a **modelled analog 4-pole low-pass**, a **VCA**, and a four-stage **effects chain**, with deep modulation over all of it. The architecture follows the ASM Leviasynth, and all of the content (wavetables, algorithms, presets, phrases) is original.
+**KMISynth** is a hybrid algorithmic polyphonic synthesizer for Windows (VST3 plugin and standalone app). Each of its 16 voices has **8 multi-mode oscillators** wired together by **morphable algorithms (148 built in)**. They feed a **digital multimode filter**, then a **modelled analog 4-pole low-pass**, a **VCA**, and a four-stage **effects chain**, with deep modulation over all of it. The architecture follows the ASM Leviasynth, and all of the content (wavetables, algorithms, presets, phrases) is original.
 
 ![KMISynth Home page](https://github.com/KellyMurphy/KMISynth/raw/main/docs/images/home.png)
 
@@ -13,15 +13,15 @@
 | Understand how the parts connect | [Signal Flow](Signal-Flow) |
 | Build your first patch, step by step | [Making a Patch](Making-a-Patch) |
 | Copy a working starting point for a bass, pad, bell… | [Patch Recipes](Patch-Recipes) |
-| Hear all 120 factory sounds | [Sound Library](Sound-Library) · [🎧 player](https://kellymurphy.github.io/KMISynth/sounds.html) |
+| Hear all 256 factory sounds | [Sound Library](Sound-Library) · [🎧 player](https://kellymurphy.github.io/KMISynth/sounds.html) |
 
 ## Module reference
 
 | Module | What it does |
 |---|---|
 | [Oscillators](Oscillators) | 8 per voice. Carriers make sound; modulators reshape carriers with 7 modes (Phase/Freq Mod, PW Mod, Hard Sync, 3 kinds of phase distortion). |
-| [Waveforms](Waveforms) | 50 band-limited wavetables in 6 groups, plus 8 User slots for your own WAVs. Wave Scan crossfades through them. |
-| [Algorithms](Algorithms) | 64 preset wirings, a Custom 8×8 matrix, and Morph across 8 slots. |
+| [Waveforms](Waveforms) | 322 band-limited wavetables: 50 single waves and 17 scannable families of 16 frames, plus 8 User slots for your own WAVs. Wave Scan morphs through them. |
+| [Algorithms](Algorithms) | 148 preset wirings, a Custom 8×8 matrix, and Morph across 8 slots. |
 | [Filters and VCA](Filters-and-VCA) | 18-type digital filter → analog ladder → VCA, with gain staging. |
 | [Envelopes](Envelopes) | 13 per voice (5 main + 8 oscillator envelopes), DAHDSR with curves, loops and alternative triggers. |
 | [LFOs](LFOs) | 5 LFOs plus a vibrato LFO: poly, single or free-running, step sequences, S&H, one-shot. |
@@ -46,5 +46,5 @@
 | Polyphony | 16 voices × 8 oscillators (Osc Stereo uses voices in pairs) |
 | Oversampling | 2× (switchable to 1×) |
 | CPU | A full patch (16 voices × 8 oscillators, 2× oversampling, all FX) uses about 14–15% of one core on a Ryzen 9 7940HS |
-| Presets | 120 factory, with MP3 demos; user presets in `Documents\KMISynth\Presets` |
+| Presets | 256 factory, with MP3 demos; user presets in `Documents\KMISynth\Presets` |
 | License | [GNU AGPL v3](https://github.com/KellyMurphy/KMISynth/blob/main/LICENSE) (built on JUCE, used under its AGPLv3 licence) |

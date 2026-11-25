@@ -10,7 +10,7 @@ The Oscillators page edits one oscillator at a time. Its **section title** tells
 
 | Control | Range | Notes |
 |---|---|---|
-| **Waveform** | 50 built-in + 8 User | See [Waveforms](Waveforms). Sine is the classic FM starting point. |
+| **Waveform** | 322 built-in + 8 User | See [Waveforms](Waveforms). Sine is the classic FM starting point. |
 | **Invert** | on/off | Flips the wave upside down. |
 | **Load WAV…** | — | Load a single-cycle file or a wavetable into the User slots. |
 
@@ -21,9 +21,11 @@ The Oscillators page edits one oscillator at a time. Its **section title** tells
 | Control | Range | Notes |
 |---|---|---|
 | **Wave Scan** | 0–100% | 0 = the selected wave, 100% = *Scan Range* waves further on. |
-| **Wave Scan Range** | 0–57 | 0 = off. |
+| **Wave Scan Range** | 0 up to the whole bank | 0 = off. 15 sweeps one whole wavetable family when you start on its frame 1. |
 
-Scan is a mod destination per oscillator (*Osc N Scan*) and for all oscillators at once (*All Osc Scan*). Route an LFO, envelope, velocity or macro to it (right-click › **Modulate with…**) and the timbre moves by itself. The picture beside the knobs shows the live crossfade. Hear **Wave Scanner**, **Crystal Bloom**, **Growl Scan**, **Tidal Drone** and **Scan Orchestra**.
+Scan is a mod destination per oscillator (*Osc N Scan*) and for all oscillators at once (*All Osc Scan*). Route an LFO, envelope, velocity or macro to it (right-click › **Modulate with…**) and the timbre moves by itself. The picture beside the knobs shows the live crossfade. The **wavetable families** are made for this: pick frame 1 of a family (e.g. *FM Index 1*), set Scan Range to 15, and Wave Scan morphs through all 16 frames. See [Waveforms](Waveforms#wavetable-families).
+
+Hear **Wave Scanner**, **Crystal Bloom**, **Growl Scan**, **Tidal Drone**, **Scan Orchestra**, **Wavetable Tour** and **Living Tables**.
 
 ## Pitch
 

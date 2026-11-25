@@ -26,15 +26,16 @@ Open the **Algorithm** page and pick **One Pair** from *Preset Algorithm*. The d
 | Many Into One | Several modulators on one carrier, each with its own ratio and envelope |
 | Eight Carriers | Additive / layered sounds with no FM at all (drawbar organs, wavetable layers) |
 
-You can also click cells in the 8×8 matrix to wire your own; the patch switches to **Custom**. All 64 are listed in [[Algorithms]].
+You can also click cells in the 8×8 matrix to wire your own; the patch switches to **Custom**. All 148 are listed in [[Algorithms]].
 
 ## 3. Set up the carrier
 
 Open **Oscillators › Osc 1**. The section title confirms it is a carrier.
 
-- **Waveform:** the base tone. Sine is the classic FM starting point; any of the 50 [[tables|Waveforms]] works (Saw, Reed, Choir, Bell Partials…).
+- **Waveform:** the base tone. Sine is the classic FM starting point; any of the 322 [[tables|Waveforms]] works (Saw, Reed, Choir, Bell Partials, or a frame of one of the wavetable families…).
 - **Initial Level:** how loud the carrier is. Leave it near 128 for now.
 - **Wave Scan / Scan Range:** set Scan Range to, say, 4 and turn Wave Scan. The oscillator crossfades from the selected wave through the next four in the Waveform menu. Route an LFO or envelope to it (right-click › **Modulate with…**) and the timbre moves on its own. The picture beside the knobs shows what is playing.
+  For a smooth morph, pick **frame 1** of a family under **Wavetables** in the menu (Pulse Width, Vowel Morph, FM Index…) and set Scan Range to **15**: Wave Scan then sweeps the whole family.
 - **Load WAV…:** load your own single-cycle WAV, or a wavetable WAV of 2048-sample frames (it fills several User slots and sets Scan Range to sweep them).
 
 ## 4. Add a modulator

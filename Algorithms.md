@@ -8,7 +8,7 @@ An **algorithm** decides how the eight oscillators of a voice are wired: which o
 
 | Mode | What it does |
 |---|---|
-| **Single** | Use one of the 64 preset algorithms below (*Preset Algorithm*). |
+| **Single** | Use one of the 148 preset algorithms below (*Preset Algorithm*). |
 | **Morph** | Crossfade between up to 8 *morph slots*, each holding a preset algorithm, *Silence* or *Off*. **Morph Position** (1.00–8.00) picks where you are; connection weights blend smoothly between neighbouring slots. *Algorithm Morph* is a mod destination, so an LFO, envelope, macro or the mod wheel can sweep it (see **Slow Tide** and **Morph Bells** in the [Sound Library](Sound-Library)). |
 | **Custom** | Wire your own in the 8×8 matrix. Clicking any matrix cell switches the patch to Custom. |
 
@@ -33,9 +33,9 @@ An **algorithm** decides how the eight oscillators of a voice are wired: which o
 | Additive / drawbar organs, layered wavetables (no FM at all) | Eight Carriers |
 | Organ with a little FM shimmer | Organ Plus Mod |
 | One modulator shared by many carriers (chorus-like sidebands) | Fan Out · Shared Bus · Sideband Trio |
-| Feedback loops and chaos | Ring of Four · Ring of Eight · Mutual Pairs · Reverse Tower |
+| Feedback loops and chaos | Ring of Three · Ring of Four · Ring of Eight · Mutual Pairs · Reverse Tower |
 
-## All 64 preset algorithms
+## All 148 preset algorithms
 
 | # | Name | Connections | Carriers | Notes |
 |---:|---|---|---|---|
@@ -103,6 +103,90 @@ An **algorithm** decides how the eight oscillators of a voice are wired: which o
 | 62 | **Twin Cascades Crossed** | `4>3` `3>2` `2>1` `8>7` `7>6` `6>5` `4>5` `8>1` | 1, 5 | contains a back edge (feedback loop) |
 | 63 | **Reverse Tower** | `1>2` `2>3` `3>4` `4>5` `5>6` `6>7` `7>8` | 1, 8 | contains a back edge (feedback loop) |
 | 64 | **Four Carrier Web** | `5>1` `5>2` `6>2` `6>3` `7>3` `7>4` `8>4` `8>1` | 1, 2, 3, 4 |  |
+| 65 | **Ring of Three** | `2>1` `3>2` `1>3` | 1, 4, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 66 | **Ring of Five** | `2>1` `3>2` `4>3` `5>4` `1>5` | 1, 6, 7, 8 | contains a back edge (feedback loop) |
+| 67 | **Ring of Six** | `2>1` `3>2` `4>3` `5>4` `6>5` `1>6` | 1, 7, 8 | contains a back edge (feedback loop) |
+| 68 | **Two Rings of Four** | `2>1` `3>2` `4>3` `1>4` `6>5` `7>6` `8>7` `5>8` | 1, 5 | contains a back edge (feedback loop) |
+| 69 | **Ring Feeds Carrier** | `3>2` `4>3` `2>4` `2>1` | 1, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 70 | **Mutual Pair Into One** | `2>3` `3>2` `2>1` `3>1` | 1, 4, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 71 | **Two Mutual Pairs** | `2>3` `3>2` `3>1` `5>6` `6>5` `6>4` | 1, 4, 7, 8 | contains a back edge (feedback loop) |
+| 72 | **Triangle Loops** | `1>2` `2>3` `3>1` `4>5` `5>6` `6>4` | 1, 4, 7, 8 | contains a back edge (feedback loop) |
+| 73 | **Ring Over Stack** | `6>7` `7>8` `8>6` `6>5` `5>4` `4>3` `3>2` `2>1` | 1 | contains a back edge (feedback loop) |
+| 74 | **Cross-Modulated Pairs** | `1>2` `2>1` `3>4` `4>3` `5>6` `6>5` `7>8` `8>7` | 1, 2, 3, 4, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 75 | **Feedback Fan** | `8>1` `8>2` `8>3` `8>4` `1>8` | 1, 2, 3, 4, 5, 6, 7 | contains a back edge (feedback loop) |
+| 76 | **Ring Into Fan** | `6>7` `7>8` `8>6` `8>1` `8>2` `8>3` `8>4` `8>5` | 1, 2, 3, 4, 5 | contains a back edge (feedback loop) |
+| 77 | **Quad Ring** | `2>1` `4>3` `6>5` `8>7` `1>3` `3>5` `5>7` `7>1` | 1, 3, 5, 7 | contains a back edge (feedback loop) |
+| 78 | **Carrier Cross** | `2>1` `4>3` `1>3` `3>1` | 1, 3, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 79 | **Tower Top Loop** | `8>7` `7>8` `7>6` `6>5` `5>4` `4>3` `3>2` `2>1` | 1 | contains a back edge (feedback loop) |
+| 80 | **Two-Way Chain** | `2>1` `1>2` `3>2` `2>3` `4>3` `3>4` | 1, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 81 | **Star Loop** | `8>1` `1>8` `8>2` `2>8` `8>3` `3>8` | 1, 2, 3, 4, 5, 6, 7 | contains a back edge (feedback loop) |
+| 82 | **Skip Tower** | `8>7` `7>6` `6>5` `5>4` `4>3` `3>2` `2>1` `8>6` `6>4` `4>2` | 1 |  |
+| 83 | **Odd and Even Chains** | `3>1` `5>3` `7>5` `2>1` `4>2` `6>4` `8>6` | 1 |  |
+| 84 | **Leaning Pairs** | `2>1` `4>3` `6>5` `8>7` `3>1` `5>3` `7>5` | 1 |  |
+| 85 | **Ladder** | `2>1` `4>3` `6>5` `8>7` `4>2` `6>4` `8>6` | 1, 3, 5, 7 |  |
+| 86 | **Double Ladder** | `2>1` `4>3` `6>5` `8>7` `3>1` `5>3` `7>5` `4>2` `6>4` `8>6` | 1 |  |
+| 87 | **Twin Leaning Towers** | `4>3` `3>2` `2>1` `4>1` `8>7` `7>6` `6>5` `8>5` | 1, 5 |  |
+| 88 | **Shortcut Tower** | `8>7` `7>6` `6>5` `5>4` `4>3` `3>2` `2>1` `5>1` | 1 |  |
+| 89 | **Express Tower** | `8>7` `7>6` `6>5` `5>4` `4>3` `3>2` `2>1` `8>1` `7>1` `6>1` | 1 |  |
+| 90 | **Cascade Steps** | `3>2` `2>1` `3>1` `6>5` `5>4` `6>4` `8>7` | 1, 4, 7 |  |
+| 91 | **Stack Six, Pair** | `6>5` `5>4` `4>3` `3>2` `2>1` `8>7` | 1, 7 |  |
+| 92 | **Stack Five, Three** | `5>4` `4>3` `3>2` `2>1` `8>7` `7>6` | 1, 6 |  |
+| 93 | **Four, Three, One** | `4>3` `3>2` `2>1` `7>6` `6>5` | 1, 5, 8 |  |
+| 94 | **Tower, Every Other Heard** | `8>7` `7>6` `6>5` `5>4` `4>3` `3>2` `2>1` | 1, 3, 5, 7 |  |
+| 95 | **Tower, Middle Heard** | `8>7` `7>6` `6>5` `5>4` `4>3` `3>2` `2>1` | 1, 5 |  |
+| 96 | **Tower, All Heard** | `8>7` `7>6` `6>5` `5>4` `4>3` `3>2` `2>1` | 1, 2, 3, 4, 5, 6, 7, 8 |  |
+| 97 | **Twin Towers Crossed Top** | `4>3` `3>2` `2>1` `8>7` `7>6` `6>5` `4>7` `8>3` | 1, 5 | contains a back edge (feedback loop) |
+| 98 | **Two Into Three** | `7>1` `7>2` `7>3` `8>1` `8>2` `8>3` | 1, 2, 3, 4, 5, 6 |  |
+| 99 | **Three Into Two** | `3>1` `4>1` `5>1` `3>2` `4>2` `5>2` | 1, 2, 6, 7, 8 |  |
+| 100 | **Four By Four** | every higher osc → every lower osc (16 edges) | 1, 2, 3, 4 |  |
+| 101 | **Braid** | `3>1` `3>2` `4>1` `4>2` `5>3` `5>4` `6>3` `6>4` `7>5` `8>6` | 1, 2 |  |
+| 102 | **Lattice** | every higher osc → every lower osc (12 edges) | 1, 2 |  |
+| 103 | **Diamond Stack** | `2>1` `3>1` `4>2` `4>3` `5>4` `6>5` `7>5` `8>6` | 1 |  |
+| 104 | **Hourglass** | `5>4` `6>4` `7>4` `4>2` `4>3` `2>1` `3>1` | 1, 8 |  |
+| 105 | **Wide Diamond** | `5>2` `5>3` `5>4` `2>1` `3>1` `4>1` `8>7` `7>6` `6>5` | 1 |  |
+| 106 | **Two Webs** | `3>1` `4>1` `3>2` `4>2` `7>5` `8>5` `7>6` `8>6` | 1, 2, 5, 6 |  |
+| 107 | **Full Ternary** | `2>1` `3>1` `4>1` `5>2` `6>3` `7>4` `8>2` | 1 |  |
+| 108 | **Root Fan Stack** | `3>2` `2>1` `4>1` `5>1` `6>1` `7>6` `8>7` | 1 |  |
+| 109 | **Broom** | `2>1` `3>2` `4>3` `5>4` `6>4` `7>4` `8>4` | 1 |  |
+| 110 | **Cascade Into Pairs** | `8>7` `7>2` `7>4` `7>6` `2>1` `4>3` `6>5` | 1, 3, 5 |  |
+| 111 | **Organ With Two Mods** | `7>1` `7>2` `8>3` `8>4` | 1, 2, 3, 4, 5, 6 |  |
+| 112 | **Five Carriers, Three Mods** | `6>1` `6>2` `6>3` `7>4` `8>5` | 1, 2, 3, 4, 5 |  |
+| 113 | **Pairs With Shared Top** | `2>1` `4>3` `6>5` `8>1` `8>3` `8>5` | 1, 3, 5, 7 |  |
+| 114 | **Fan, All Heard** | `8>1` `8>2` `8>3` `8>4` `8>5` `8>6` `8>7` | 1, 2, 3, 4, 5, 6, 7, 8 |  |
+| 115 | **Pairs, All Heard** | `2>1` `4>3` `6>5` `8>7` | 1, 2, 3, 4, 5, 6, 7, 8 |  |
+| 116 | **One Mod, Four Carriers** | `2>1` `2>3` `2>4` `2>5` | 1, 3, 4, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 117 | **Upward Pairs** | `1>2` `3>4` `5>6` `7>8` | 1, 2, 4, 6, 8 | contains a back edge (feedback loop) |
+| 118 | **Stack Over Three** | `8>7` `7>1` `7>2` `7>3` | 1, 2, 3, 4, 5, 6 |  |
+| 119 | **Linked Fans** | `4>1` `4>2` `4>3` `8>5` `8>6` `8>7` `4>8` | 1, 2, 3, 5, 6, 7 | contains a back edge (feedback loop) |
+| 120 | **Dense Six** | every higher osc → every lower osc (15 edges) | 1, 7, 8 |  |
+| 121 | **Full Mesh Four** | every higher osc → every lower osc (12 edges) | 1, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 122 | **Dense Top** | `6>5` `7>5` `8>5` `7>6` `8>6` `8>7` `5>4` `4>3` `3>2` `2>1` | 1 |  |
+| 123 | **Gong** | `4>3` `3>1` `4>2` `2>1` `6>5` `8>7` `7>5` | 1, 5 |  |
+| 124 | **Chimes** | `3>1` `3>2` `5>4` `6>4` `8>7` | 1, 2, 4, 7 |  |
+| 125 | **Glass** | `2>1` `3>1` `4>1` `6>5` | 1, 5, 7, 8 |  |
+| 126 | **Kalimba** | `2>1` `3>1` `5>4` `7>6` | 1, 4, 6, 8 |  |
+| 127 | **Lead Stack Plus Sub** | `4>3` `3>2` `2>1` `5>1` `8>7` | 1, 6, 7 |  |
+| 128 | **Bass Fork** | `3>2` `4>2` `2>1` `5>1` `6>5` | 1, 7, 8 |  |
+| 129 | **Sync Lead** | `2>1` `3>2` `4>3` `6>5` `7>5` `8>5` | 1, 5 |  |
+| 130 | **String Section** | `5>1` `5>2` `6>3` `6>4` `7>5` `8>6` | 1, 2, 3, 4 |  |
+| 131 | **Pentagon** | `2>1` `3>1` `4>2` `4>3` `5>4` | 1, 6, 7, 8 |  |
+| 132 | **Long and Short** | `8>7` `7>6` `6>5` `5>1` `3>2` `2>1` `4>1` | 1 |  |
+| 133 | **Two Into Tower** | `7>6` `8>6` `6>5` `5>4` `4>3` `3>2` `2>1` | 1 |  |
+| 134 | **Tower Into Two** | `8>7` `7>6` `6>5` `5>4` `4>3` `3>1` `3>2` | 1, 2 |  |
+| 135 | **Split Ends** | `8>7` `7>6` `6>5` `5>4` `4>2` `4>3` `2>1` `3>1` | 1 |  |
+| 136 | **Chain Into Fan** | `8>7` `7>6` `6>1` `6>2` `6>3` `6>4` `6>5` | 1, 2, 3, 4, 5 |  |
+| 137 | **Mirrored Fans** | `2>1` `3>1` `4>1` `8>5` `8>6` `8>7` | 1, 5, 6, 7 |  |
+| 138 | **Loop Atop Pairs** | `7>8` `8>7` `8>2` `8>4` `8>6` `2>1` `4>3` `6>5` | 1, 3, 5 | contains a back edge (feedback loop) |
+| 139 | **Ring of Seven** | `2>1` `3>2` `4>3` `5>4` `6>5` `7>6` `1>7` | 1, 8 | contains a back edge (feedback loop) |
+| 140 | **Ring of Four, Fan** | `2>1` `3>2` `4>3` `1>4` `4>5` `4>6` `4>7` `4>8` | 1, 5, 6, 7, 8 | contains a back edge (feedback loop) |
+| 141 | **Twin Triangles** | `2>1` `3>1` `3>2` `5>4` `6>4` `6>5` | 1, 4, 7, 8 |  |
+| 142 | **Bell Ladder** | `2>1` `4>3` `6>5` `4>1` `6>3` `7>5` `8>5` | 1, 3, 5 |  |
+| 143 | **Gamelan** | `3>1` `3>2` `4>1` `4>2` `5>3` `5>4` | 1, 2, 6, 7, 8 |  |
+| 144 | **Electric Piano** | `2>1` `4>3` `5>4` `6>3` | 1, 3, 7, 8 |  |
+| 145 | **Clav** | `2>1` `3>2` `4>2` `6>5` | 1, 5, 7, 8 |  |
+| 146 | **Brass Stack** | `2>1` `3>1` `4>3` `5>1` | 1, 6, 7, 8 |  |
+| 147 | **Breathy Lead** | `2>1` `3>1` `4>2` `4>3` | 1, 5, 6, 7, 8 |  |
+| 148 | **Bass Pair Stack** | `4>3` `3>2` `2>1` `6>5` | 1, 5, 7, 8 |  |
 
 ## Building a custom algorithm
 

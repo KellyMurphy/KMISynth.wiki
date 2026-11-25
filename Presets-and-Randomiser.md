@@ -4,8 +4,8 @@
 
 | | Factory | User |
 |---|---|---|
-| Where | Built into the plugin (defined in code) | `Documents\KMISynth\Presets` (subfolders are fine) |
-| How many | 120, in 13 categories | As many as you like |
+| Where | Built into the plugin (defined in code; the last 136 generated from specs in `scripts/presets3`) | `Documents\KMISynth\Presets` (subfolders are fine) |
+| How many | 256, in 13 categories | As many as you like |
 | Editable | Load, change, then save as a user preset | Yes |
 | Format | — | `.kmip` (XML) |
 

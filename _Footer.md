@@ -1,0 +1,1 @@
+[KMISynth on GitHub](https://github.com/KellyMurphy/KMISynth) · [README](https://github.com/KellyMurphy/KMISynth#readme) · [Requirements](https://github.com/KellyMurphy/KMISynth/blob/main/docs/REQUIREMENTS.md) · Licensed AGPL-3.0

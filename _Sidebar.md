@@ -7,6 +7,7 @@
 - [[Making a Patch|Making-a-Patch]]
 - [[Patch Recipes|Patch-Recipes]]
 - [[Sound Library|Sound-Library]]
+- [🎧 Sound player](https://kellymurphy.github.io/KMISynth/sounds.html)
 
 **Sound sources**
 - [[Oscillators]]

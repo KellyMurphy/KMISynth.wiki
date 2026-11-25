@@ -8,29 +8,29 @@
 
 | If you want to… | Read |
 |---|---|
-| Install it and make a sound in five minutes | [[Getting Started|Getting-Started]] |
-| Find your way around the screen | [[User Interface|User-Interface]] |
-| Understand how the parts connect | [[Signal Flow|Signal-Flow]] |
-| Build your first patch, step by step | [[Making a Patch|Making-a-Patch]] |
-| Copy a working starting point for a bass, pad, bell… | [[Patch Recipes|Patch-Recipes]] |
-| Hear all 120 factory sounds | [[Sound Library|Sound-Library]] |
+| Install it and make a sound in five minutes | [Getting Started](Getting-Started) |
+| Find your way around the screen | [User Interface](User-Interface) |
+| Understand how the parts connect | [Signal Flow](Signal-Flow) |
+| Build your first patch, step by step | [Making a Patch](Making-a-Patch) |
+| Copy a working starting point for a bass, pad, bell… | [Patch Recipes](Patch-Recipes) |
+| Hear all 120 factory sounds | [Sound Library](Sound-Library) · [🎧 player](https://kellymurphy.github.io/KMISynth/sounds.html) |
 
 ## Module reference
 
 | Module | What it does |
 |---|---|
-| [[Oscillators]] | 8 per voice. Carriers make sound; modulators reshape carriers with 7 modes (Phase/Freq Mod, PW Mod, Hard Sync, 3 kinds of phase distortion). |
-| [[Waveforms]] | 50 band-limited wavetables in 6 groups, plus 8 User slots for your own WAVs. Wave Scan crossfades through them. |
-| [[Algorithms]] | 64 preset wirings, a Custom 8×8 matrix, and Morph across 8 slots. |
-| [[Filters and VCA|Filters-and-VCA]] | 18-type digital filter → analog ladder → VCA, with gain staging. |
-| [[Envelopes]] | 13 per voice (5 main + 8 oscillator envelopes), DAHDSR with curves, loops and alternative triggers. |
-| [[LFOs]] | 5 LFOs plus a vibrato LFO: poly, single or free-running, step sequences, S&H, one-shot. |
-| [[Modulation]] | A 32-slot mod matrix (routes can modulate other routes) and 8 macros with 8 routes each. |
-| [[Effects]] | Pre-FX insert → Delay → Reverb → Post-FX insert. |
-| [[Voice and Performance|Voice-and-Performance]] | Poly/mono/unison modes, glide, Osc Stereo, Panner, Voice Mod, bit depth, MPE, MIDI learn. |
-| [[Arpeggiator]] | 10 modes including 64 original phrases, octave modes, ratchets, chance, swing and MIDI out. |
-| [[Sequencer]] | Two polyphonic note tracks plus 8 macro lanes, up to 128 steps, real-time and step recording. |
-| [[Scales and Tuning|Scales-and-Tuning]] | 44 scales plus Custom, Key Lock, 7 historical temperaments and Scala `.scl`/`.kbm` files. |
+| [Oscillators](Oscillators) | 8 per voice. Carriers make sound; modulators reshape carriers with 7 modes (Phase/Freq Mod, PW Mod, Hard Sync, 3 kinds of phase distortion). |
+| [Waveforms](Waveforms) | 50 band-limited wavetables in 6 groups, plus 8 User slots for your own WAVs. Wave Scan crossfades through them. |
+| [Algorithms](Algorithms) | 64 preset wirings, a Custom 8×8 matrix, and Morph across 8 slots. |
+| [Filters and VCA](Filters-and-VCA) | 18-type digital filter → analog ladder → VCA, with gain staging. |
+| [Envelopes](Envelopes) | 13 per voice (5 main + 8 oscillator envelopes), DAHDSR with curves, loops and alternative triggers. |
+| [LFOs](LFOs) | 5 LFOs plus a vibrato LFO: poly, single or free-running, step sequences, S&H, one-shot. |
+| [Modulation](Modulation) | A 32-slot mod matrix (routes can modulate other routes) and 8 macros with 8 routes each. |
+| [Effects](Effects) | Pre-FX insert → Delay → Reverb → Post-FX insert. |
+| [Voice and Performance](Voice-and-Performance) | Poly/mono/unison modes, glide, Osc Stereo, Panner, Voice Mod, bit depth, MPE, MIDI learn. |
+| [Arpeggiator](Arpeggiator) | 10 modes including 64 original phrases, octave modes, ratchets, chance, swing and MIDI out. |
+| [Sequencer](Sequencer) | Two polyphonic note tracks plus 8 macro lanes, up to 128 steps, real-time and step recording. |
+| [Scales and Tuning](Scales-and-Tuning) | 44 scales plus Custom, Key Lock, 7 historical temperaments and Scala `.scl`/`.kbm` files. |
 
 ## Everything else
 

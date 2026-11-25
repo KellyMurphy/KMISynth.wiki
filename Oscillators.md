@@ -10,7 +10,7 @@ The Oscillators page edits one oscillator at a time. Its **section title** tells
 
 | Control | Range | Notes |
 |---|---|---|
-| **Waveform** | 50 built-in + 8 User | See [[Waveforms]]. Sine is the classic FM starting point. |
+| **Waveform** | 50 built-in + 8 User | See [Waveforms](Waveforms). Sine is the classic FM starting point. |
 | **Invert** | on/off | Flips the wave upside down. |
 | **Load WAV…** | — | Load a single-cycle file or a wavetable into the User slots. |
 
@@ -92,7 +92,7 @@ For **PW Mod, PD and Hard Sync**, the modulator's **pitch** sets how often the p
 
 | Control | Notes |
 |---|---|
-| **Oscillator N Envelope** | A full DAHDSR envelope for this oscillator (see [[Envelopes]]). It drives *Env Level*. |
+| **Oscillator N Envelope** | A full DAHDSR envelope for this oscillator (see [Envelopes](Envelopes)). It drives *Env Level*. |
 | **Env Source** | *Self* (the oscillator's own envelope) or *Env 1 / Env 2 / Env 3*: follow one of the main envelopes instead, so several oscillators share one contour. |
 | **Direct Out** (Osc 2–8) | Also send this oscillator to the output, on top of the algorithm. A modulator can be heard *and* modulate. |
 | **Mute** | Silence the oscillator (useful while editing). |

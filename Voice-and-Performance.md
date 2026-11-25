@@ -32,7 +32,7 @@ The **Voice** page holds everything about how notes are allocated and played: po
 
 | Control | Notes |
 |---|---|
-| **Glide** | **Off**, **Glide** (smooth slide) or **Glissando** (steps in semitones, or through the scale when a [[scale|Scales-and-Tuning]] is set) |
+| **Glide** | **Off**, **Glide** (smooth slide) or **Glissando** (steps in semitones, or through the scale when a [scale](Scales-and-Tuning) is set) |
 | **Glide Time** | Also a mod destination |
 | **Legato** | Glide only when notes overlap (mono modes) |
 

@@ -109,11 +109,11 @@ Each factory preset shows one technique (see the [[Sound Library|Sound-Library]]
 
 | Preset | Technique | Listen |
 |---|---|---|
-| **Velvet Tines** | Two-pair electric piano | [▶](https://github.com/KellyMurphy/KMISynth/raw/main/docs/audio/01-velvet-tines.mp3) |
-| **Glass Carillon** | Inharmonic bell ratios | [▶](https://github.com/KellyMurphy/KMISynth/raw/main/docs/audio/02-glass-carillon.mp3) |
-| **Sync Sweeper** | Hard Sync | [▶](https://github.com/KellyMurphy/KMISynth/raw/main/docs/audio/06-sync-sweeper.mp3) |
-| **Phase Brass** | Phase distortion | [▶](https://github.com/KellyMurphy/KMISynth/raw/main/docs/audio/08-phase-brass.mp3) |
-| **Wave Scanner** | Layered wavetables | [▶](https://github.com/KellyMurphy/KMISynth/raw/main/docs/audio/35-wave-scanner.mp3) |
-| **Grand Tour** | Everything at once | [▶](https://github.com/KellyMurphy/KMISynth/raw/main/docs/audio/22-grand-tour.mp3) |
+| **Velvet Tines** | Two-pair electric piano | [▶](https://kellymurphy.github.io/KMISynth/sounds.html#01-velvet-tines) |
+| **Glass Carillon** | Inharmonic bell ratios | [▶](https://kellymurphy.github.io/KMISynth/sounds.html#02-glass-carillon) |
+| **Sync Sweeper** | Hard Sync | [▶](https://kellymurphy.github.io/KMISynth/sounds.html#06-sync-sweeper) |
+| **Phase Brass** | Phase distortion | [▶](https://kellymurphy.github.io/KMISynth/sounds.html#08-phase-brass) |
+| **Wave Scanner** | Layered wavetables | [▶](https://kellymurphy.github.io/KMISynth/sounds.html#35-wave-scanner) |
+| **Grand Tour** | Everything at once | [▶](https://kellymurphy.github.io/KMISynth/sounds.html#22-grand-tour) |
 
 Next: [[Patch Recipes|Patch-Recipes]] has step-by-step starting points for basses, pads, bells, organs, leads and rhythmic patches.

@@ -29,7 +29,7 @@ Up to **32 routes** per patch. Several routes can target the same destination; t
 | Pressure | Poly Aftertouch, Channel Aftertouch | With MPE on, a note's channel pressure feeds its Poly Aftertouch routes |
 | Controllers | Mod Wheel, Pitch Bend, Expression, Sustain Pedal, CC 0–127 | MIDI-learned CCs still reach the matrix as CC sources |
 | MPE | Timbre (MPE CC74) | Per note with MPE on; global CC74 otherwise |
-| Voice | Voice Mod (bipolar), Voice Mod+ (unipolar) | A fixed offset per voice number: see [[Voice Mod|Voice-and-Performance#voice-mod]] |
+| Voice | Voice Mod (bipolar), Voice Mod+ (unipolar) | A fixed offset per voice number: see [Voice Mod](Voice-and-Performance#voice-mod) |
 | Macros | Macro 1–8 | |
 
 ## Destinations

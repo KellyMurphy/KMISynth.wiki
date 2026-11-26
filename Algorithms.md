@@ -9,7 +9,7 @@ An **algorithm** decides how the eight oscillators of a voice are wired: which o
 | Mode | What it does |
 |---|---|
 | **Single** | Use one of the 148 preset algorithms below (*Preset Algorithm*). |
-| **Morph** | Crossfade between up to 8 *morph slots*, each holding a preset algorithm, *Silence* or *Off*. **Morph Position** (1.00–8.00) picks where you are; connection weights blend smoothly between neighbouring slots. *Algorithm Morph* is a mod destination, so an LFO, envelope, macro or the mod wheel can sweep it (see **Slow Tide** and **Morph Bells** in the [Sound Library](Sound-Library)). |
+| **Morph** | Crossfade between up to 8 *morph slots*, each holding a preset algorithm, *Silence* or *Off*. **Morph Position** picks where you are, from 1.00 to the number of enabled slots (the knob's range follows the slots you turn on); connection weights blend smoothly between neighbouring slots. The Morph knob and slots are greyed out unless Mode is Morph, and *Preset Algorithm* is greyed out unless Mode is Single. *Algorithm Morph* is a mod destination, so an LFO, envelope, macro or the mod wheel can sweep it (see **Slow Tide** and **Morph Bells** in the [Sound Library](Sound-Library)). |
 | **Custom** | Wire your own in the 8×8 matrix. Clicking any matrix cell switches the patch to Custom. |
 
 ## Reading the notation

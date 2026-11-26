@@ -2,28 +2,43 @@
 
 ## 1. Install
 
-### From the installer
+Download the latest release from the [Releases page](https://github.com/KellyMurphy/KMISynth/releases). Each zip has an `INSTALL.txt` with the same steps.
+
+### Windows
 
 Run `KMISynth-<version>-Windows-Setup.exe`. It installs:
 
 - the **VST3** bundle into `C:\Program Files\Common Files\VST3`, and
 - optionally the **standalone app** into `Program Files\KMISynth`, with a Start-menu entry.
 
-The installer never touches your presets in `Documents\KMISynth`, including when you uninstall.
+The builds are not code-signed yet, so SmartScreen may warn: choose **More info**, then **Run anyway**. The installer never touches your presets in `Documents\KMISynth`, including when you uninstall. Prefer to install by hand? `KMISynth-<version>-Windows.zip` has the same files.
+
+### macOS (11 or later, Apple Silicon or Intel)
+
+Unzip `KMISynth-<version>-macOS.zip`, then copy:
+
+- `KMISynth.component` to `~/Library/Audio/Plug-Ins/Components` (Logic, GarageBand, MainStage and other Audio Unit hosts),
+- `KMISynth.vst3` to `~/Library/Audio/Plug-Ins/VST3`,
+- `KMISynth.app` to `Applications`.
+
+The builds are not signed with an Apple Developer ID yet, so macOS blocks them until you clear the download flag once. In Terminal:
+
+```sh
+xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/KMISynth.component
+xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/KMISynth.vst3
+xattr -dr com.apple.quarantine /Applications/KMISynth.app
+```
+
+If a host doesn't list the Audio Unit, run `killall -9 AudioComponentRegistrar` (or log out and back in) and rescan.
 
 ### From a build
 
-If you built it yourself (see [[Building from Source|Building-from-Source]]), the outputs are in `build\plugin\KMISynth_artefacts\Release\`:
-
-- copy `VST3\KMISynth.vst3` to `C:\Program Files\Common Files\VST3`;
-- or run `Standalone\KMISynth.exe` directly.
-
-CI builds on GitHub also upload the VST3 and installer as workflow artifacts.
+If you built it yourself, see [[Building from Source|Building-from-Source]] for where the outputs are and where to copy them.
 
 ## 2. Load it
 
 - **In a DAW:** rescan plugins if needed, then insert **KMISynth** on an instrument track.
-- **Standalone:** open `KMISynth.exe` and pick your audio device and MIDI input in its settings.
+- **Standalone:** open `KMISynth.exe` (Windows) or `KMISynth.app` (macOS) and pick your audio device and MIDI input in its settings.
 
 No keyboard? The [[User Interface|User-Interface]] has an on-screen keyboard.
 

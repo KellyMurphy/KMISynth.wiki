@@ -1,6 +1,6 @@
 # KMISynth Wiki
 
-**KMISynth** is a hybrid algorithmic polyphonic synthesizer for Windows (VST3 plugin and standalone app). Each of its 16 voices has **8 multi-mode oscillators** wired together by **morphable algorithms (148 built in)**. They feed a **digital multimode filter**, then a **modelled analog 4-pole low-pass**, a **VCA**, and a four-stage **effects chain**, with deep modulation over all of it. The architecture follows the ASM Leviasynth, and all of the content (wavetables, algorithms, presets, phrases) is original.
+**KMISynth** is a hybrid algorithmic polyphonic synthesizer for Windows and macOS (VST3 and Audio Unit plugins, and a standalone app). Download it from the [Releases page](https://github.com/KellyMurphy/KMISynth/releases). Each of its 16 voices has **8 multi-mode oscillators** wired together by **morphable algorithms (148 built in)**. They feed a **digital multimode filter**, then a **modelled analog 4-pole low-pass**, a **VCA**, and a four-stage **effects chain**, with deep modulation over all of it. The architecture follows the ASM Leviasynth, and all of the content (wavetables, algorithms, presets, phrases) is original.
 
 ![KMISynth Home page](https://github.com/KellyMurphy/KMISynth/raw/main/docs/images/home.png)
 
@@ -34,17 +34,17 @@
 
 ## Everything else
 
-- [[Presets and the Randomiser|Presets-and-Randomiser]]: saving, the browser, tags, `.kmip` files and the Random button.
-- [[Building from Source|Building-from-Source]]: Visual Studio, CMake, tests, installer, demo renders, CI.
+- [[Presets and the Randomiser|Presets-and-Randomiser]]: saving, About Patch (author, description, tags), the browser, community patches, `.kmip` files and the Random button.
+- [[Building from Source|Building-from-Source]]: Windows (Visual Studio) and macOS (Xcode tools), CMake, tests, installer, demo renders, CI and releases.
 - [[FAQ and Troubleshooting|FAQ-and-Troubleshooting]].
 
 ## At a glance
 
 | | |
 |---|---|
-| Format | VST3 and Standalone, Windows (x64) |
+| Format | VST3 and Standalone on Windows (x64); Audio Unit, VST3 and Standalone on macOS 11+ (universal: Apple Silicon and Intel) |
 | Polyphony | 16 voices × 8 oscillators (Osc Stereo uses voices in pairs) |
 | Oversampling | 2× (switchable to 1×) |
 | CPU | A full patch (16 voices × 8 oscillators, 2× oversampling, all FX) uses about 14–15% of one core on a Ryzen 9 7940HS |
-| Presets | 256 factory, with MP3 demos; user presets in `Documents\KMISynth\Presets` |
+| Presets | 256 factory, with MP3 demos; user presets in `Documents/KMISynth/Presets`; a [community library](https://github.com/KellyMurphy/KMISynth-UserPatches) one click away |
 | License | [GNU AGPL v3](https://github.com/KellyMurphy/KMISynth/blob/main/LICENSE) (built on JUCE, used under its AGPLv3 licence) |

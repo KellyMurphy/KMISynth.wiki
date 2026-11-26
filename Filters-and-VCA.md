@@ -1,6 +1,8 @@
 # Filters and VCA
 
-After the oscillators, each voice passes through a **digital multimode filter**, then a **modelled analog 4-pole low-pass ladder**, then the **VCA**. All three are on the **Filters / VCA** page. See [[Signal Flow|Signal-Flow]] for where they sit.
+After the oscillators, each voice passes through a **digital multimode filter**, then a **modelled analog 4-pole low-pass ladder**, then the **VCA**. All three are on the **Filters / VCA** page, with the envelopes that drive them (Env 1 → digital filter, Env 2 → analog filter, Env 3 → VCA) shown and editable below: drag the handles on each graph or turn its Delay–Release knobs. Curves, loops and triggers are on the [[Envelopes]] page. See [[Signal Flow|Signal-Flow]] for where they sit.
+
+![Filters / VCA page](https://github.com/KellyMurphy/KMISynth/raw/main/docs/images/filters.png)
 
 ```
 carriers × OSCs Level → [Bit Depth] → Digital Filter → Output Level → Analog Filter → VCA → pan → effects

@@ -8,6 +8,8 @@ The effects process the mixed stereo output of all voices, in this fixed order (
 
 ![Effects page](https://github.com/KellyMurphy/KMISynth/raw/main/docs/images/effects.png)
 
+The page lays the four stages out left to right in that order, above an output scope. While the Delay or Reverb is switched off, its other controls are greyed out.
+
 Where you put an insert matters. A chorus in **slot 1** is then delayed and reverberated (a classic keys sound). In **slot 4** it also colours the echoes and the reverb tail. A compressor or distortion in slot 1 shapes the dry synth; in slot 4 it squashes or drives the whole wet mix.
 
 ## Insert slots (Pre-FX and Post-FX)

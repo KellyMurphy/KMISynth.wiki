@@ -30,6 +30,21 @@ Every LFO is available in the mod matrix twice: **LFO N** (bipolar, −1…+1) a
 | **One-Shot** | Off, On, Step | *On*: run one cycle then stop (an extra envelope). *Step*: advance one step per note instead of running (**Glitch Conveyor**) |
 | **Steps** | 2–64 | Length of the step sequence |
 
+## Shape preview and handles
+
+Below the controls, the **Shape** graph runs a copy of the LFO and draws **three cycles from note-on**, exactly as it will play: wave, phase, smoothing, delay, fade-in and level. Synced rates are drawn at 120 BPM. With a Step wave it sits beside the step editor.
+
+Drag its handles to edit:
+
+| Handle | Drag | Sets |
+|---|---|---|
+| Right edge (with a dashed level line) | Up / down | **Level** |
+| On the curve where the wave starts | Sideways | **Phase**: drag right to slide the wave right |
+| Bottom marker | Sideways | **Delay** |
+| Top marker | Sideways | **Fade** (measured from the end of the delay) |
+
+Rate stays on its knob: the graph always shows three cycles, whatever the rate.
+
 ### Trigger modes
 
 | Mode | Behaviour | Use for |

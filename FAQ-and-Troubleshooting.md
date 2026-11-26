@@ -1,8 +1,12 @@
 # FAQ and Troubleshooting
 
+### Why is a control greyed out?
+
+Another setting means it would do nothing right now: for example the delay knobs while the Delay is off, Loop Stages while Loop is Off, or an oscillator's Mode when it modulates nothing. Change that setting and the control comes back. The full list is in [[User Interface|User-Interface#greyed-out-controls]].
+
 ### I changed an oscillator's Mode and nothing happened.
 
-Mode only affects **modulators**. In **Init** (Eight Carriers) every oscillator is a carrier. Pick an algorithm where that oscillator modulates something (e.g. One Pair for Osc 2). The section title on the Oscillators page tells you the role.
+Mode only affects **modulators**, so it is greyed out for carriers. In **Init** (Eight Carriers) every oscillator is a carrier. Pick an algorithm where that oscillator modulates something (e.g. One Pair for Osc 2). The section title on the Oscillators page tells you the role.
 
 ### I raised a modulator's level and the sound got brighter, not louder. Is that right?
 
@@ -48,11 +52,27 @@ MPE (lower zone): yes. VST3 Note Expression: not yet (JUCE's VST3 wrapper doesn'
 
 ### Mac / Linux / AU / CLAP?
 
-The current build targets Windows VST3 and Standalone.
+Windows: VST3 and Standalone. macOS 11+: Audio Unit, VST3 and Standalone, as one universal build for Apple Silicon and Intel. Linux and CLAP builds aren't available yet.
+
+### macOS says the plugin "is damaged" or "can't be opened".
+
+The builds aren't signed with an Apple Developer ID yet, so macOS quarantines them. Run the `xattr` commands in [[Getting Started|Getting-Started#macos-11-or-later-apple-silicon-or-intel]] (also in the zip's `INSTALL.txt`) once after copying.
+
+### Windows SmartScreen warns about the installer.
+
+The installer isn't code-signed yet. Choose **More info**, then **Run anyway**.
+
+### On Apple Silicon the CPU use is higher than on Intel.
+
+The engine's vectorised code path is SSE (Intel); Apple Silicon uses the portable path for now.
 
 ### Where are my presets?
 
-`Documents\KMISynth\Presets`. The installer and uninstaller never touch this folder.
+`Documents\KMISynth\Presets` on Windows, `~/Documents/KMISynth/Presets` on macOS. The installer and uninstaller never touch this folder. Community patches go into its `Community` subfolder.
+
+### How do I credit myself on a patch I share?
+
+Fill in **Author** in [[About Patch|Presets-and-Randomiser#about-patch]] (the **About…** button, or the panel Save shows). It is saved in the `.kmip` file and shown in the preset browser.
 
 ### Can I load my own waveforms?
 

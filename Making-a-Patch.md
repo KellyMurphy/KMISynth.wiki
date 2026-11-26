@@ -98,7 +98,7 @@ A typical keys patch: chorus in slot 1, a little delay, a plate or hall reverb a
 
 ## 10. Save it
 
-Click **Save…** and give it a name. User presets live in `Documents\KMISynth\Presets` (subfolders are fine) and appear under **User** in the preset browser. Right-click a user preset there to add tags so search finds it. See [[Presets and Randomiser|Presets-and-Randomiser]].
+Click **Save…** and give it a name. User presets live in `Documents\KMISynth\Presets` (subfolders are fine) and appear under **User** in the preset browser. If the patch has no author, description or tags yet, KMISynth asks for them first: fill them in so you (and anyone you share it with) can find it later. Change them any time with **About…** in the header. See [[Presets and Randomiser|Presets-and-Randomiser#about-patch]].
 
 ## Stuck for ideas?
 

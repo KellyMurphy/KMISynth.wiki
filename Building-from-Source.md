@@ -1,16 +1,20 @@
 # Building from Source
 
-## Requirements
+Prebuilt packages are on the [Releases page](https://github.com/KellyMurphy/KMISynth/releases). To build it yourself you need a C++20 compiler, **CMake 3.25+**, **Git**, and an internet connection for the first configure, which fetches **JUCE 8.0.15**.
 
-- Windows with **Visual Studio 2022** and the **C++ workload**. Its bundled CMake is enough.
-- **JUCE 8.0.15** is fetched automatically on the first configure.
-- Optional: **Inno Setup 6** (installer), **ffmpeg** (MP3 demos).
-
-## Build
-
-```powershell
+```sh
 git clone https://github.com/KellyMurphy/KMISynth.git
 cd KMISynth
+```
+
+## Windows
+
+Requirements:
+
+- **Visual Studio 2022** (Community is fine) with the **Desktop development with C++** workload. Its bundled CMake is enough.
+- Optional: **Inno Setup 6** (installer), **Python 3** (preset generation), **ffmpeg** (MP3 demos).
+
+```powershell
 .\scripts\build.ps1                      # Release: VST3 + Standalone + tests
 .\scripts\build.ps1 -Test                # build, then run the engine tests
 .\scripts\build.ps1 -EngineOnly -Test    # DSP only, no JUCE (fast iteration)
@@ -20,6 +24,31 @@ Outputs in `build\plugin\KMISynth_artefacts\Release\`:
 
 - `VST3\KMISynth.vst3`: copy it to `C:\Program Files\Common Files\VST3`.
 - `Standalone\KMISynth.exe`
+
+## macOS
+
+Requirements:
+
+- **macOS 11** or later, Apple Silicon or Intel.
+- **Xcode**, or just the **Command Line Tools** (`xcode-select --install`), for clang and Git.
+- **CMake 3.25+**, e.g. `brew install cmake` with [Homebrew](https://brew.sh), or the installer from [cmake.org](https://cmake.org/download/).
+- Optional: **Python 3**, **ffmpeg** (`brew install ffmpeg`).
+
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel
+ctest --test-dir build --output-on-failure      # engine tests
+```
+
+That builds for your Mac's own architecture. For a universal build like the release packages, add `-DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0` to the first command. `-DKMI_BUILD_PLUGIN=OFF` builds the engine only; `-G Xcode` makes an Xcode project.
+
+Outputs in `build/plugin/KMISynth_artefacts/Release/`:
+
+- `AU/KMISynth.component`: copy it to `~/Library/Audio/Plug-Ins/Components`.
+- `VST3/KMISynth.vst3`: copy it to `~/Library/Audio/Plug-Ins/VST3`.
+- `Standalone/KMISynth.app`
+
+If a host doesn't see a newly copied AU, run `killall -9 AudioComponentRegistrar` and rescan; `auval -v aumu Kmis Kmii` checks that it loads. A plugin you build yourself isn't quarantined.
 
 ## Repository layout
 
@@ -85,7 +114,7 @@ The [sound player](https://kellymurphy.github.io/KMISynth/sounds.html) is served
 
 ## UI snapshots
 
-Set `KMI_UI_SNAPSHOT_DIR` and run the standalone app. It renders every page (plus a few non-default states) to PNG files, round-trips every factory preset through the plugin parameters (`presets-check.txt`), and exercises MIDI learn (`midi-check.txt`):
+Set `KMI_UI_SNAPSHOT_DIR` and run the standalone app. It renders every page (plus a few non-default states) to PNG files and runs the editor's self-checks, each writing a `*-check.txt` that ends in `ALL OK`: factory presets round-tripped through the plugin parameters (`presets-check.txt`), MIDI learn, preset search, User waves, the Randomiser, the sequencer, tuning, the graph drag handles, the community-patch installer, remembered tabs and About Patch metadata. Set `KMI_COMMUNITY_LIVE=1` as well to include a real download of the community library.
 
 ```powershell
 $env:KMI_UI_SNAPSHOT_DIR = "$env:TEMP\kmi-snap"; .\build\plugin\KMISynth_artefacts\Release\Standalone\KMISynth.exe
@@ -96,6 +125,8 @@ Snapshot mode changes parameters during its second pass, so use a throwaway inst
 ## Continuous integration
 
 `.github/workflows/ci.yml` runs on every push and pull request (Windows, VS 2022). It builds Release, runs the engine tests through ctest, validates the VST3 with **pluginval** at strictness 10, builds the installer, and uploads the VST3, installer and pluginval logs as artifacts.
+
+`.github/workflows/release.yml` builds the release packages: a universal macOS build (AU, VST3, Standalone; engine tests on both architectures, `auval`, pluginval on the AU and VST3, ad-hoc signing) and the Windows installer and zip. Run it by hand from the Actions tab to test without publishing. Pushing a tag such as `v0.1.0-rc3` also creates a GitHub pre-release with the packages attached, using `.github/release/notes.md` as the notes.
 
 ## Format compatibility
 
